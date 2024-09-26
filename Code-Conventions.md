@@ -102,7 +102,7 @@ export async function DELETE(
 ```
 
 ## PATCH
-```javascript# 
+```javascript
 export async function PATCH(
   req: Request,
   { params }: { params: { id: string } },
