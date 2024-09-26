@@ -1,14 +1,20 @@
-Checkout this [Github Tutorial](https://youtu.be/9H3ct20Td4k) on youtube for more clari.
+# Github Youtube Tutorial
+
+Checkout this video to see how to create issues, commit/push changes, and make pull requests in this repository.
+
+[![Github Tutorial](https://img.youtube.com/vi/9H3ct20Td4k/0.jpg)](https://www.youtube.com/watch?v=9H3ct20Td4k)
+
+# Workflows
 
 ## Branch Naming
 
 The branch naming convention is as follows:
-* For new features: `feature/<issueNum>-description`
-* For bug fixes: `bugfix/<issueNum>-fix-description`
-* For hotfixes: `hotfix/<issueNum>-urgent-fix-description`
-* For documentation: `docs/<issueNum>-description`
-* For refactoring: `refactor/<issueNum>-description`
-* For improvements: `improve/<issueNum>-description`
+* For new features: `<issue-num>-feature-<description>`
+* For bug fixes: `<issue-num>-bug-<description>`
+* For hotfixes: `<issue-num>-hotfix-<description>`
+* For documentation: `<issue-num>-docs-<description>`
+* For refactoring: `<issue-num>-refactor-<description>`
+* For improvements: `<issue-num>-improve-<description>`
 
 ## Commit Guidlines
 
