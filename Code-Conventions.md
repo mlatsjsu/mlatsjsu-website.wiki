@@ -187,6 +187,9 @@ export default function Error() {
 ```
 
 # Component
+Create a directory in the atoms, molecules, or organisms folder with your component name (e.g., `my-component/`). Add these two files.
+
+`component.tsx`
 ```javascript
 interface Props {
   ...
@@ -195,4 +198,17 @@ interface Props {
 export const MyComponent: React.FC<Props> = ({ ...props }) => {
   ...
 };
+```
+
+`index.ts`
+```javascript
+export { MyComponent as default } from './component';
+export * from './component';
+```
+
+Then make sure to export the directory in the `index.ts` of the parent directory.
+
+```javascript
+...
+export * from './my-component';
 ```
