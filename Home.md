@@ -15,7 +15,7 @@ Before jumping into the codebase, you should have experience with the following:
 - Git
 - Github
 
-If you are not familiar with any these technologies, please check out the [Resources](#additional-resources) section:
+If you are not familiar with any these technologies, please check out the [Resources](#resources) section:
 
 # Installation
 
