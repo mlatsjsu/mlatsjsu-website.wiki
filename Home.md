@@ -41,6 +41,8 @@ npm install
 
 3. Create .env.local file (Ask for the .env file):
 
+If you're on windowws, run `npm install touch-cli -g` first.
+
 ```bash
 touch .env.local
 ```
